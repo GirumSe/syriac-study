@@ -1,0 +1,4 @@
+# Copyrighted textbook scan: never publish
+*.pdf
+# Personal tutor notes, local only
+CLAUDE.md
